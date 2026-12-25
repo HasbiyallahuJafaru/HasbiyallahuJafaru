@@ -1,104 +1,51 @@
-Hasbiyallahu Jafaru
+# I build websites and apps that take manual work off your team.
 
-Systems Engineer · Product Builder · Production-Focused Developer
+I'm Hasbiyallahu Jafaru, a full-stack developer in Kaduna, Nigeria. If your customers need to book, order or pay online, I can build that for you. I handle the design and the code, put it online, and look after it once people are using it. My clients are in Nigeria and abroad.
 
-Portfolio and live client work: [hasbiyallahu.xyz](https://hasbiyallahu.xyz). Website designer in Kaduna, Nigeria, building business websites, booking systems and Telegram bots.
+**I'm taking on contract work.** [WhatsApp](https://wa.me/2348157193900) · [Email](mailto:jhasbiyallahu@gmail.com) · [Portfolio and pricing](https://hasbiyallahu.xyz) · [LinkedIn](https://linkedin.com/in/hasbiyallahu-jafaru)
 
-I build software that solves real operational problems, from the first architectural decision to deployment and ongoing maintenance.
+## Work you can visit
 
-I look for gaps in existing workflows, identify opportunities to simplify them, and build systems that businesses can actually use. My work spans backend engineering, API development, web and mobile applications, automation, and AI-enabled products.
+<a href="https://ytclipper.xyz"><img src="assets/yt-clipper.jpg" alt="YT Clipper website: Long videos in, Shorts out" width="100%"></a>
 
-My focus is not just getting software to work. It is making systems understandable, maintainable, secure, and practical to operate.
+**[YT Clipper](https://ytclipper.xyz)** is a free Windows app I made. Give it a long video and it picks out the best moments, cuts them into short clips with captions, and keeps the speaker in the picture. It also writes the posts and schedules them to your social accounts. There are 224 automated tests on the code that does the work, and another test that runs the whole app from start to finish.<br>
+Electron, React, TypeScript, Python, FFmpeg · [Source code](https://github.com/HasbiyallahuJafaru/aicontentstudio)
 
-What I Do
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://astheraspace.com"><img src="assets/asthera.jpg" alt="ASTHERA website with Earth seen from space"></a>
+<br><b><a href="https://astheraspace.com">ASTHERA</a></b><br>
+A website for a Nigerian space and astronomy initiative. The pages can be updated without calling a developer, and any claim to be "first" links to the news report behind it.<br>
+Next.js, Sanity · <a href="https://github.com/HasbiyallahuJafaru/asthera">Source code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://crediblehopefoundation.org"><img src="assets/credible-hope.jpg" alt="Credible Hope Foundation website: We Plant Hope, We Grow People"></a>
+<br><b><a href="https://crediblehopefoundation.org">Credible Hope Foundation</a></b><br>
+A website for a non-profit. Someone visiting for the first time can see what the foundation does and how to help.
+</td>
+</tr>
+</table>
 
-- Build systems: Design and develop backend services, APIs, databases, web applications, and mobile products.
-- Deploy applications: Configure and deploy applications using platforms such as Railway, Render, Netlify, and Vercel.
-- Integrate services: Connect payment providers, external APIs, authentication systems, messaging platforms, and AI services.
-- Maintain software: Improve existing codebases, investigate failures, resolve bugs, and make systems easier to extend.
-- Think beyond the feature: Consider reliability, security, operating costs, observability, and long-term maintainability.
+## Other projects
 
-Selected Projects
+| Project | What it does | Built with |
+|---|---|---|
+| **[Bliss Urban Hotels](https://github.com/HasbiyallahuJafaru/blissurban)** | A hotel website. Guests ask for a room, food, laundry or a car, and the right staff get the message on Telegram | Next.js, Sanity, Telegram |
+| **[FinBook](https://github.com/HasbiyallahuJafaru/finbook)** (in development) | Bookkeeping for people who import cars. It shows the profit on each car and refuses any entry that doesn't balance | NestJS, Next.js, PostgreSQL |
+| **[Noor Companion](https://github.com/HasbiyallahuJafaru/Noor-Companion)** | A phone app for daily Islamic practice. Users can also call a therapist and pay through Paystack | Flutter, Node.js, PostgreSQL |
+| **Dispatch** (in development, private) | A delivery service that works out the price, then sends the job to a rider from one of several logistics companies | NestJS, Next.js, Expo, PostGIS |
 
-Zoomguru
+## What you can hire me for
 
-Production application · Video conferencing and collaboration
+- A business website that loads fast on a phone and that you can update yourself
+- An online store, a booking system, or a dashboard for your staff
+- Paystack payments, or a Telegram bot that takes orders for you
+- Connecting the tools you already use so nobody has to copy things across by hand
+- Fixing, launching or looking after software you already have
 
-A live application designed to support online meetings and virtual collaboration.
+For developers, the tools I use most are TypeScript, React, Next.js, NestJS, Python, FastAPI, Flutter, PostgreSQL, Railway, Vercel and Netlify.
 
-- My work: Product development, application architecture, backend and frontend implementation, integrations, deployment, and maintenance
-- Engineering focus: Building a reliable production application with practical user workflows and maintainable system architecture
-- Status: Live
-- Live application: "Zoomguru" (https://Zoomguru.xyz)
-- Repository: "GitHub repository" (https://github.com/HasbiyallahuJafaru/Zoomguru)
+## Start a project
 
-PDFGee
-
-Document processing application · PDF management and productivity
-
-A system under development focused on improving how users work with PDF documents.
-
-- My work: Product development, application architecture, backend and frontend implementation, and feature development
-- Engineering focus: Document workflows, application usability, and building a maintainable foundation for future capabilities
-- Status: Under development
-- Live application: PDFGee (https://pdfgee.com)
-- Repository: "GitHub repository" (https://github.com/HasbiyallahuJafaru/pdfgee-new)
-
-KYC-GO
-
-KYC and verification platform · Identity and compliance workflows
-
-A product under development designed to support streamlined know-your-customer and identity verification processes.
-
-- My work: Product development, system design, backend and frontend implementation, and workflow development
-- Engineering focus: Structuring secure verification workflows and creating a foundation that can support reliable integrations
-- Status: Under development
-- Live application: Not currently available
-- Repository: "GitHub repository" (https://github.com/HasbiyallahuJafaru/KYC-GO)
-
-How I Approach Engineering
-
-1. Understand the real problem before choosing the technology.
-2. Design the simplest architecture that satisfies the requirements.
-3. Build and validate the essential functionality.
-4. Deploy with appropriate configuration, security controls, and monitoring.
-5. Document operational decisions and make future changes safer.
-
-I use AI-assisted development tools to accelerate implementation, but the engineering objective remains the same: deliver a system whose behavior can be understood, tested, and maintained.
-
-Core Technologies
-
-- Backend: TypeScript, NestJS, Python, FastAPI
-- Frontend: React, Next.js
-- Mobile: Flutter, React Native Expo
-- Data: PostgreSQL, Prisma, Drizzle, Redis
-- Infrastructure: Railway, Render, Netlify, Vercel
-- Integrations: Paystack, messaging APIs, AI APIs, third-party services
-
-My project-specific choices depend on the requirements, operating constraints, and expected workload.
-
-Current Direction
-
-I am particularly interested in building shared infrastructure that makes complex services easier and more affordable to access.
-
-One area I am exploring is a unified logistics platform where businesses can integrate delivery through an API and access a network of logistics providers and riders without building the entire delivery infrastructure themselves.
-
-The broader idea is simple: identify fragmented workflows, build the missing coordination layer, and make it practical for other businesses to use.
-
-Let's Work Together
-
-I am open to projects involving:
-
-- Backend systems and API development
-- Application deployment and production troubleshooting
-- Software maintenance and technical improvements
-- Third-party integrations and workflow automation
-- AI-enabled products and business systems
-
-If you have an existing application that needs to be improved, a product that needs to be shipped, or an operational problem that software could solve, let's talk.
-
-Email: jhasbiyallahu@gmail.com
-LinkedIn: "Hasbiyallahu Jafaru" (https://linkedin.com/in/hasbiyallahu-jafaru)
-GitHub: "HasbiyallahuJafaru" (https://github.com/HasbiyallahuJafaru)
-
-«Build the system. Make it work. Make it maintainable.»
+Tell me what's slowing your business down. I'll tell you what it would take to fix and what it would cost. [Message me on WhatsApp](https://wa.me/2348157193900) or [send an email](mailto:jhasbiyallahu@gmail.com).
